@@ -19,6 +19,7 @@ Major parts used in HackRF One:
 * [RFFC5072 mixer/synthesizer](http://www.rfmd.com/store/rffc5072-1.html)
   * [Datasheet](http://www.rfmd.com/CS/Documents/RFFC5071_2DS.pdf)
   * [Other Documentation](http://www.rfmd.com/store/rffc5072-1.html) ; click "Technical Documents" - includes programming guides and application notes.
+* [W25Q80BV 8M-bit Flash](https://www.winbond.com/resource-files/w25q80bv%20revk%2020151203.pdf)
 
 Block Diagrams
 ==============
