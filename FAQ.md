@@ -77,7 +77,7 @@ I'm trying to run `hackrf_transfer` and hackrf_set_sample_rate fails. The libusb
 
 ### A:
 
-Follow the instructions to [update your firmware](https://github.com/mossmann/hackrf/wiki/Updating-Firmware).
+Follow the instructions to [update your firmware](Updating Firmware).
 
 ## What is this big spike in the center of my received spectrum?
 
@@ -216,8 +216,8 @@ HackRF's concrete specifications include operating frequency range, maximum samp
 ## Troubleshooting
 
 ### Q:
-Why is a known signal at an incorrect frequency, while adjusting the center frequency offsets the incorrect frequency even further or less?
+Why is a known signal at an incorrect frequency which changes at a surprising rate when changing the center frequency?
 
 ### A:
 
-You are probably using firmware not associated with the CPLD bitstream (firmware). If using the latest git code, first [update the HackRF firmware](https://github.com/mossmann/hackrf/tree/master/firmware/README), then [install the `host` code](https://github.com/mossmann/hackrf/tree/master/host/README.md), then [install the CPLD bitstream](https://github.com/mossmann/hackrf/tree/master/firmware/cpld/README), followed by powering the HackRF down and back up.
+You may have a version mismatch between the firmware and CPLD bitstream. [Update your firmware to the latest release](Updating Firmware) to solve this problem.

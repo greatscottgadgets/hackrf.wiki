@@ -42,7 +42,7 @@ The first two tools (```hackrf_info``` and ```hackrf_transfer```) should cover m
 
  * **hackrf_spiflash** A tool to write new firmware to HackRF. This is mostly used for [[Updating Firmware]].
 
- * **hackrf_cpldjtag** A tool to update the CPLD on HackRF. This is also sometimes used when [[Updating Firmware]].
+ * **hackrf_cpldjtag** A tool to update the CPLD on HackRF. This is needed only when [[Updating Firmware]] to a version prior to 2021.03.1.
 
 
 # Handling HackRF data

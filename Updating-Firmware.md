@@ -1,10 +1,10 @@
-HackRF devices ship with firmware on the SPI flash memory and with a bitstream programmed onto the CPLD.  The firmware can be updated with nothing more than a USB cable and host computer.
+HackRF devices ship with firmware on the SPI flash memory.  The firmware can be updated with nothing more than a USB cable and host computer.
 
-These instructions allow you to upgrade the firmware and CPLD bitstream in order to take advantage of new features or bug fixes.
+These instructions allow you to upgrade the firmware in order to take advantage of new features or bug fixes.
 
 If you have any difficulty making this process work from your native operating system, you can [use Pentoo or the GNU Radio Live DVD](https://github.com/mossmann/hackrf/wiki/Getting-Started-with-HackRF-and-GNU-Radio#try-your-hackrf-with-pentoo-linux) to perform the updates.
 
-## Step 1: Updating the SPI Flash Firmware
+## Updating the SPI Flash Firmware
 
 To update the firmware on a working HackRF One, use the hackrf_spiflash program:
 
@@ -20,21 +20,16 @@ After writing the firmware to SPI flash, you may need to reset the HackRF device
 
 If you get an error that mentions HACKRF_ERROR_NOT_FOUND, check out the [FAQ](https://github.com/mossmann/hackrf/wiki/FAQ#i-cant-seem-to-access-my-hackrf-under-linux). It's often a permissions problem that can be quickly solved.
 
-## Step 2: Updating the CPLD
+## Updating the CPLD
 
-To update to the latest CPLD image, first update the SPI flash firmware, libhackrf, and hackrf-tools.
+Older versions of HackRF firmware (prior to release 2021.03.1) require an additional step to program a bitstream into the CPLD.
+
+To update the CPLD image, first update the SPI flash firmware, libhackrf, and hackrf-tools to the version you are installing.
 Then:
 
     hackrf_cpldjtag -x firmware/cpld/sgpio_if/default.xsvf
 
 After a few seconds, three LEDs should start blinking.  This indicates that the CPLD has been programmed successfully.  Reset the HackRF device by pressing the RESET button or by unplugging it and plugging it back in.
-
-In an upcoming firmware/tools release (some time in 2019), you can check the version of the CPLD flash. The hackrf_info command will print a CRC32 "checksum" value that can be used to compare against these values from prior firmware releases:
-
-Release   | CRC32
-----------|-----------
-2017.02.1 | 0x8b150ff6
-2018.01.1 | 0x8b150ff6
 
 ## Only if Necessary: DFU Boot
 
