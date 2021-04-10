@@ -1,7 +1,7 @@
 Major parts used in HackRF One:
 
-* [MAX2837 2.3 to 2.7 GHz transceiver](http://www.maxim-ic.com/datasheet/index.mvp/id/5452/t/al)
-  * [Datasheet](http://datasheets.maxim-ic.com/en/ds/MAX2837.pdf)
+* [MAX2837 2.3 to 2.7 GHz transceiver](https://www.maximintegrated.com/en/products/comms/wireless-rf/MAX2837.html)
+  * [Datasheet](https://datasheets.maximintegrated.com/en/ds/MAX2837.pdf)
   * There's also a register map document that Mike received directly from Maxim. Send an email to Mike or submit a support request to Maxim if you want a copy.
 * [MAX5864 ADC/DAC](http://www.maxim-ic.com/datasheet/index.mvp/id/3946/t/do)
   * [Datasheet](http://datasheets.maxim-ic.com/en/ds/MAX5864.pdf)
