@@ -41,7 +41,6 @@ Welcome to the HackRF wiki! For project status and information about HackRF hard
 These pages are maintained for archival purposes.
 
 * [Jawbreaker](https://github.com/mossmann/hackrf/wiki/Jawbreaker)
-* [HackRF Beta Program](https://github.com/mossmann/hackrf/wiki/HackRF-Beta-Program) (Received a Jawbreaker?  Start here!)
 * [Design Goals](https://github.com/mossmann/hackrf/wiki/Design-Goals)
 * [Future Hardware Modifications](https://github.com/mossmann/hackrf/wiki/Future-Hardware-Modifications)
 * [Lemondrop Bring-Up](https://github.com/mossmann/hackrf/wiki/Lemondrop-Bring-Up)
