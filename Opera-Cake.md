@@ -1,9 +1,9 @@
-Opera cake (sometimes operacake) is an antenna switching add on board for HackRF.
+Opera Cake is an antenna switching add on board for HackRF.
 
 ## Using Opera Cake
 
 ### Board Address
-As communication with Operacake is based on I2C, each board has an address.  The default address is `24`, but this can be changed by setting jumpers on P1.  To list the address of one or more opera cake boards:
+As communication with Opera Cake is based on I2C, each board has an address.  The default address is `24`, but this can be changed by setting jumpers on P1.  To list the address of one or more opera cake boards:
 ```
 hackrf_operacake -l
 ```
